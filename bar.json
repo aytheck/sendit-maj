@@ -1,31 +1,31 @@
 {
- "version": "0.33.0",
+ "version": "0.34.0",
  "files": [
   {
-   "name": "bar-0.33.0-bootloader.bin",
+   "name": "bar-0.34.0-bootloader.bin",
    "size": 15104,
    "sha256": "2a71d69b471e20c2bac7fb469f3c6a807b3ebee780e348e5889db0da849ca363"
   },
   {
-   "name": "bar-0.33.0-partitions.bin",
+   "name": "bar-0.34.0-partitions.bin",
    "size": 3072,
    "sha256": "148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1"
   },
   {
-   "name": "bar-0.33.0-boot_app0.bin",
+   "name": "bar-0.34.0-boot_app0.bin",
    "size": 8192,
    "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
   },
   {
-   "name": "bar-0.33.0-apexbox.bin",
-   "size": 491536,
-   "sha256": "a50c8f77fcd5c4d55ba5acc924f0cb1726cf1e8e5e0bf956baf598fecefe2f7e"
+   "name": "bar-0.34.0-apexbox.bin",
+   "size": 496224,
+   "sha256": "df3b55450b74f1724fbea16536e54a4dbfcc5d5553e899eee14726d77c83ba61"
   },
   {
-   "name": "ApexBox-0.33.0.exe.gz",
-   "size": 3903803,
-   "sha256": "6ab27e59b9a20f95ba46719a662bdb9c9ff0bb1d139687d60cd6ec4db50a863e"
+   "name": "ApexBox-0.34.0.exe.gz",
+   "size": 3907677,
+   "sha256": "215831a673a144d45dc6b537d76e54f87ce7c405ad7f611901fc5a7213ba87f5"
   }
  ],
- "sig": "p8FGAqHJ7U6iMqz2D5u0BHB/q+YlFl+RXKrO9J6dcz/BD9GQvqrhPUwrchxrBwuewHLDXfqnbYPiUI6QyntFBQ=="
+ "sig": "tf4K/t3L82Eq4MJNIQjpXz+6F0tYgngJRpxRoBxuH0RaDL6Fm45ZPWOssdw+WcnL5t5wSnqmhMLReHw67m2FDA=="
 }
